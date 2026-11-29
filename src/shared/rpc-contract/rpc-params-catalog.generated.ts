@@ -1349,6 +1349,7 @@ export const RPC_PARAMS_BY_METHOD = {
   'bots.delete': BotDelete,
   'bots.dingtalk.configure': BotDingTalkConfigure,
   'bots.dingtalk.disconnect': BotDingTalkTarget,
+  'bots.dingtalk.dismissReplyReview': BotDingTalkTarget,
   'bots.dingtalk.pair': BotDingTalkTarget,
   'bots.dingtalk.status': BotDingTalkTarget,
   'bots.github.setDefaultBot': BotGitHubDefaultBot,
